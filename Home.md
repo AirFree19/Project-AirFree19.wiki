@@ -35,6 +35,7 @@ Neodimio-imana lur arraroen iman mota erabiliena da.
   <img width="460" height="300" src="https://cdn-tienda.bricogeek.com/615-thickbox_default/iman-de-neodimio-cubo.jpg">
 </p>
 
+
 ## Raspberry
 Raspberry Pi 1, 2, 3 eta 3+ modeloetan oinarrituta. Nodo Zentrala izango da.
 
@@ -43,13 +44,14 @@ Raspberry Pi 1, 2, 3 eta 3+ modeloetan oinarrituta. Nodo Zentrala izango da.
 </p>
 
 # PROIEKTUAREN MONTAKETA
-Proiektuaren montaketarekin hasteko, lehendabizi hainbat probak egin ziren bai Beetle-arekin eta bai Magnetic Reed-arekin. Proba hauek ondo atera ziren momentuan lehenengo PCB-ak sortzen hasi ziren. PCB hau Beetle batentzako lekua izango zuen, erresistentzia batentzako baita ere eta azkenik Magnetic Reed-arentzako. Hiruak batera Leihoetako sentsore bat sortzen dute.
-
- 
+Proiektuaren montaketarekin hasteko, lehendabizi hainbat probak egin ziren bai Beetle-arekin eta bai Magnetic Reed-arekin. Proba hauek ondo atera ziren momentuan lehenengo PCB-ak sortzen hasi ziren. PCB hau Beetle batentzako lekua izango zuen, erresistentzia batentzako baita ere eta azkenik Magnetic Reed-arentzako. Hiruak batera Leihoetako sentsore bat sortzen dute. Hortaz aparte, switch bat ezarri zen, dispositiboa nahi dugun baikotzean itzaltzeko aukera izateko.
 
 
 <p align="center">
-  <img width="460" height="300" src="file:///C:/Users/Asus-port/Pictures/Leihoak%20sensor.PNG">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Leihoak%20sensor.PNG">
 </p>
+<p align="center">1. Leihoko sentsoreen eskema proteusean.
+
+
 
 
