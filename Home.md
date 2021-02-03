@@ -5,7 +5,7 @@ Covid-19aren aurrean bizitzen ari garen situazioa errexteko, 20 minuturo 5 minut
 ## ESP32 Beetle x(2) 
 Beetle-a leihoko sentsoreen burbuina izango da. Ortaz aparte NodeRed-ekin mezularia izango da.
 <p align="center">
-  <img width="460" height="300" src="https://images-na.ssl-images-amazon.com/images/I/61%2BqvvB9jmL._AC_SX522_.jpg">
+  <img width="300" height="250" src="https://images-na.ssl-images-amazon.com/images/I/61%2BqvvB9jmL._AC_SX522_.jpg">
 </p>
 
 ## ESP8266 NodeMCU
@@ -25,6 +25,7 @@ Magnetic Reed-ak leihoa irekita edo itxita dagoen jakiteko erabiliko ditugu. Swi
 
 ## Airearen kalitatea sentsorea(Metriful MS430)
 Metriful sentsorea CO2 sentsore bezala lan egingo du. Berez ez dauka CO2 sentsore bat baina dauzkan sentsorei esker hanbit kalkulo egin ondoren CO2 kantitatearen aproximazio bat lortu dezake.
+
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwblSzBO-Mvk6_2urAxk1zS9GUyYxrpQ1_Eg&usqp=CAU)
 
 ## Iman txikiak x(2).
