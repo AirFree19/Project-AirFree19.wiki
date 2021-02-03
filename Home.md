@@ -44,7 +44,7 @@ Raspberry Pi 1, 2, 3 eta 3+ modeloetan oinarrituta. Nodo Zentrala izango da.
 </p>
 
 # PROIEKTUAREN MONTAKETA
-Proiektuaren montaketarekin hasteko, lehendabizi hainbat probak egin ziren bai Beetle-arekin eta bai Magnetic Reed-arekin. Proba hauek ondo atera ziren momentuan lehenengo PCB-ak sortzen hasi ziren. PCB hau Beetle batentzako lekua izango zuen, erresistentzia batentzako baita ere eta azkenik Magnetic Reed-arentzako. Hiruak batera Leihoetako sentsore bat sortzen dute. Hortaz aparte, switch bat ezarri zen, dispositiboa nahi dugun baikotzean itzaltzeko aukera izateko.
+Proiektuaren montaketarekin hasteko, lehendabizi hainbat probak egin ziren bai Beetle-arekin eta bai Magnetic Reed-arekin. Proba hauek ondo atera ziren momentuan lehenengo PCB-ak sortzen hasi ziren. PCB hau Beetle batentzako lekua izango zuen, erresistentzia batentzako baita ere eta azkenik Magnetic Reed-arentzako. Hiruak batera Leihoetako sentsore bat sortzen dute. Hortaz aparte, switch bat ezarri zen, dispositiboa nahi dugun baikotzean itzaltzeko aukera izateko. (Bi sentsoreak bateria bat eramango dute karkaxa generalean)
 
 
 <p align="center">
@@ -52,6 +52,17 @@ Proiektuaren montaketarekin hasteko, lehendabizi hainbat probak egin ziren bai B
 </p>
 <p align="center">1. Leihoko sentsoreen eskema proteusean.
 
+((Foto PCB plaka))
 
+
+Leihoetan bukatzean, CO2 sentsorearekin eta ESP8266-arekin hasi izan genezakeen. Honekin, baita ere, probak egin izan behar genituen. Proba hauek konkluienteak izan zirenean, honen PCB sortu egin zen. Kasu honetan PCB-ak soilik bi elementu eramango zituen, Metrifula(sentsorea) eta ESP8266.
+
+
+<p align="center">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/CO2%20Sensor.PNG">
+</p>
+<p align="center">3. CO2-sentsoreen eskema proteusean.
+
+((Foto PCB Plaka))
 
 
