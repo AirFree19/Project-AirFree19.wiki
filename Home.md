@@ -2,6 +2,7 @@
 Covid-19aren aurrean bizitzen ari garen situazioa errexteko, 20 minuturo 5 minutu leihoak irekitzeko IoT sistema bat eratuko dugu. Honen helburua CO2 sentsore batekin airean dagoen hainbat datu jasoko dira eta datu hauei esker, jakingo dugu noiz ireki edo itsi ditzazkegun leihoak. Bestalde, datu guztiak Raspberry-Pi batera bidali eta honek Alexa gailuarekin (NodeRed erabilita) leihoetan eta CO2 sentsorea bertatik konfiguratzeko aukera izango dugu. Jarraian, proiektuaren krokix bat gehituko da.
 
 # ERABILI DEN MATERIALA
+Orain, proiektuan erabili diren materialen lista ikusi daiteke:
 ## ESP32 Beetle x(2) 
 ESP32 Soc txipen familia baten izena da, kostu txikikoa eta energia kontsumokoa, Wi-Fi eta Bluetooth teknologia dual integratuarekin.
 <p align="center">
