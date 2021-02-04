@@ -9,14 +9,14 @@ Covid-19aren aurrean bizitzen ari garen situazioa errexteko, 20 minuturo 5 minut
 Orain, proiektuan erabili diren materialen lista ikusi daiteke:
 ## ESP32 Beetle
 ESP32 Soc txipen familia baten izena da, kostu txikikoa eta energia kontsumokoa, Wi-Fi eta Bluetooth teknologia dual integratuarekin.
-<p align="center">
-  <img width="300" height="250" src="https://images-na.ssl-images-amazon.com/images/I/61%2BqvvB9jmL._AC_SX522_.jpg">
+<p align="">
+  <img width="150" height="150" src="https://images-na.ssl-images-amazon.com/images/I/61%2BqvvB9jmL._AC_SX522_.jpg">
 </p>
 
 ## ESP8266 NodeMCU
 ESP8266 Wi-Fi kostu txikiko txipa da, stack TCP/IP osoa eta mikrokontrolagailua dituena.
-<p align="center">
-  <img width="460" height="300" src="https://electronilab.co/wp-content/uploads/2016/02/NodeMCU-%E2%80%93-Board-de-desarrollo-con-m%C3%B3dulo-ESP8266-WiFi-y-Lua-1.jpg">
+<p align="">
+  <img width="150" height="150" src="https://electronilab.co/wp-content/uploads/2016/02/NodeMCU-%E2%80%93-Board-de-desarrollo-con-m%C3%B3dulo-ESP8266-WiFi-y-Lua-1.jpg">
 </p>
 
 ## Litio bateria
@@ -36,16 +36,16 @@ Metriful sentsorea CO2 sentsore bezala lan egingo du. Berez ez dauka CO2 sentsor
 
 ## Iman txikiak
 Neodimio-imana lur arraroen iman mota erabiliena da.
-<p align="center">
-  <img width="460" height="300" src="https://cdn-tienda.bricogeek.com/615-thickbox_default/iman-de-neodimio-cubo.jpg">
+<p align="">
+  <img width="150" height="150" src="https://cdn-tienda.bricogeek.com/615-thickbox_default/iman-de-neodimio-cubo.jpg">
 </p>
 
 
 ## Raspberry
 Raspberry Pi 1, 2, 3 eta 3+ modeloetan oinarrituta. Nodo Zentrala izango da.
 
-<p align="center">
-  <img width="460" height="300" src="https://cdn-tienda.bricogeek.com/5860-thickbox_default/raspberry-pi-4-model-b-4-gb.jpg">
+<p align="">
+  <img width="150" height="150" src="https://cdn-tienda.bricogeek.com/5860-thickbox_default/raspberry-pi-4-model-b-4-gb.jpg">
 </p>
 
 ## Alexa
