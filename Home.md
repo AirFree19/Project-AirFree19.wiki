@@ -91,4 +91,24 @@ Ondoren ESP8266 hasiko ginen. Hauei progroma sartu eta Metriful-arekin PCB-an so
 
 Azkenik Alexa eta NodeRed-ekin aurkituko gera. NodeRed-en gure lehioetan nahi dugun denbora edota nahi dugun CO2 minimoa ezarri beharko genuke. Hori egin ondoroen Alexan Silk ireki eta Dashboard ikusiko genituzke (IP-a sartu beharko genuke).
 
+# AURREKONTUA
+
+Elementua | Balioa | Kantitatea | Prezioa Unitateko | Balio totala €-tan
+------------ | ------------ | ------------- | ------------- | -------------
+ESP32 Beetle | 3,5V-6,5V | 2 | 14,29€ | 28,56€
+ESP8266 NodeMCU | 3,3V-3,6V | 1 | 2,55€ | 2,55€
+Metriful | 1,8-5V | 1 | 34,93€ | 34,93€
+Bateria | 6,4V  1,5Ah | 2 | 9,28€ | 18,56€
+Alexa | --- | 1 | 77,69€ | 77,69€
+Erresistentziak | 48Kohm | 2 | 0,12€ | 0,24€
+PCB xafla | Aurpegi bat | 3 | 5,9€ | 17,7€
+Magnetic Reed | --- | 2 | 0,62€ | 1,24€
+Raspberry | 5,1V | 1 | 36,44€ | 36,44€
+Karkaxa | --- | 3 | 5,00€ | 15,00€
+Imanak | --- | 4 | 0,32€ | 1,28€
+Elementua | Lana | Orduak | Prezioa orduko | Guztira
+M.O. | Hardware & Software | 90 | 8€ | 720€
+ | | | | Totala: | 954,19€
+
+
 
