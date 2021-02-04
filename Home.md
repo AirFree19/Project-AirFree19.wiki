@@ -110,5 +110,16 @@ Elementua | Lana | Orduak | Prezioa orduko | Guztira
 M.O. | Hardware & Software | 90 | 8€ | 720€
  | | | | Totala: | 954,19€
 
+# ONDORIOAK
+* Hasiera batean ESPNow sistema erabiltzen hasi ginen, baina ez genuen lortu ondo jutea(Arduino karpetan egongo da norbaitek probatu nahi badu)
+
+* Paintailaren bat ezarri nahi genion baina azkeneean Alexan ikustea erabaki genuen
+
+* Led bat eta bozeragailu bat ezarri nahi genizkion baina azkenean Alexak alertak egitea erabaki zen.
+
+# ERREFERENTZIAK
+
+
+
 
 
