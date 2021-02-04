@@ -1,3 +1,7 @@
+<p align="center">
+  <img width="370" height="125" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/Captura.png">
+</p>
+
 # HELBURUA
 Covid-19aren aurrean bizitzen ari garen situazioa errexteko, 20 minuturo 5 minutu leihoak irekitzeko IoT sistema bat eratuko dugu. Honen helburua CO2 sentsore batekin airean dagoen hainbat datu jasoko dira eta datu hauei esker, jakingo dugu noiz ireki edo itsi ditzazkegun leihoak. Bestalde, datu guztiak Raspberry-Pi batera bidali eta honek Alexa gailuarekin (NodeRed erabilita) leihoetan eta CO2 sentsorea bertatik konfiguratzeko aukera izango dugu. Jarraian, proiektuaren krokix bat gehituko da.
 
