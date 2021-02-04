@@ -73,6 +73,15 @@ Leihoetan bukatzean, CO2 sentsorearekin eta ESP8266-arekin hasi izan genezakeen.
 </p>
 <p align="center">4. CO2 sentsorearen plaka.
 
-Plakak egiteko, argazkietan ikusten diren bezala, lehendabizi Proteusean disenatu ziren, ondoren CircuitCam-en bidez LPKFn imprimatu ziren.Bi plakak operatibo utzi ondoren Arduino-arekin eta NodeRed-ekin martxan jartzeko prest geuden. Bitartean Kampoko karkasak disenatzen hasi ginen.
+Plakak egiteko, argazkietan ikusten diren bezala, lehendabizi Proteusean disenatu ziren, ondoren CircuitCam-en bidez LPKFn imprimatu ziren. Plakak operatibo utzi ondoren Arduino-arekin eta NodeRed-ekin martxan jartzeko prest geuden. Bitartean Kampoko karkasak disenatzen hasi ginen.
+
+# FUNTZIONAMENDUA
+Funtzinamendua hiru ataletan banatu daitezke:
+
+Lehendabizi Beetle-ak aurkituko ditugu. Hauek leihoetan ezarriko dira eta leihoa ze egoeran dagoen esango digute. Hori egiteko NodeRed bitartez Rapberry-arekin konektatuta egongo da, hau da, Wifi bidez. Hau esan nahi du oso kontsumo handia eukiko duela eta arazo hori konpontzeko BeetleSleep programa ezarri diogu. BeetleSleep-eri esker lor dezakegu gure Beetle-ak soilik piztuta egotea seinale bat bidale behar duenean horrela gure kontsumoa murrizten eta bateriaren bizitza luzatuz.
+
+Ondoren ESP8266 eta Metriful dauzkagu. Hauek Beetle-a bezala NodeRed bitartez Raspberry-arekin konektatzen dira baina kasu honetan kontsumoa ez da arazo bat, gure etxeko korrontera konektatuta egongo delako.
+
+Azkenik Alexa aurki diezadakegu. Gure sistema osoa NodeRed-etik pasatzen da Alexan ikusi ahal izateko. Besteak bezala NodeRed-era konexioa dauka Raspberry-arekin harremanetan jartzeko eta horri esker Sentsireak bidaltzen duten seinaleak Alexan ikusgarriak dira.
 
 
