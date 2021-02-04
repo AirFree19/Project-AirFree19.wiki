@@ -44,6 +44,11 @@ Raspberry Pi 1, 2, 3 eta 3+ modeloetan oinarrituta. Nodo Zentrala izango da.
   <img width="460" height="300" src="https://cdn-tienda.bricogeek.com/5860-thickbox_default/raspberry-pi-4-model-b-4-gb.jpg">
 </p>
 
+## Alexa
+Alexa Amazonek sortutako ahots bidezko laguntzaile birtuala da.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpdzqa4x0bZ604yki8ZzIau0i9Gh8POd7MLw&usqp=CAU)
+
 # PROIEKTUAREN MONTAKETA
 Proiektuaren montaketarekin hasteko, lehendabizi hainbat probak egin ziren bai Beetle-arekin eta bai Magnetic Reed-arekin. Proba hauek ondo atera ziren momentuan lehenengo PCB-ak sortzen hasi ziren. PCB hau Beetle batentzako lekua izango zuen, erresistentzia batentzako baita ere eta azkenik Magnetic Reed-arentzako. Hiruak batera Leihoetako sentsore bat sortzen dute. Hortaz aparte, switch bat ezarri zen, dispositiboa nahi dugun baikotzean itzaltzeko aukera izateko. (Bi sentsoreak bateria bat eramango dute karkaxa generalean)
 
