@@ -84,4 +84,11 @@ Ondoren ESP8266 eta Metriful dauzkagu. Hauek Beetle-a bezala NodeRed bitartez Ra
 
 Azkenik Alexa aurki diezadakegu. Gure sistema osoa NodeRed-etik pasatzen da Alexan ikusi ahal izateko. Besteak bezala NodeRed-era konexioa dauka Raspberry-arekin harremanetan jartzeko eta horri esker Sentsireak bidaltzen duten seinaleak Alexan ikusgarriak dira.
 
+# MARTXAN JARTZEA ETA DOIKETAK
+Lehenengo pausoa gure Beetle-ei programa ezartzea izango litzateke. Programa Beetle-etan sartu ondoren, lehen inprimatutako PCB plaketan erresistentzia, switch-a eta Beetle-a bertan soldatzea izango litzateke hurrengo pausoa. Azkenik Beetle-ekin bukatzeko bateria PCB-an dauzkagun pinetan konektatu eta karkaxan sartu
+
+Ondoren ESP8266 hasiko ginen. Hauei progroma sartu eta Metriful-arekin PCB-an soldatu behar izango genuke. Hauek soldatu eta gero karkaxan sartu beharko genikiztuen eta korrontera konektatu.
+
+Azkenik Alexa eta NodeRed-ekin aurkituko gera. NodeRed-en gure lehioetan nahi dugun denbora edota nahi dugun CO2 minimoa ezarri beharko genuke. Hori egin ondoroen Alexan Silk ireki eta Dashboard ikusiko genituzke (IP-a sartu beharko genuke).
+
 
