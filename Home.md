@@ -7,7 +7,7 @@ Covid-19aren aurrean bizitzen ari garen situazioa errexteko, 20 minuturo 5 minut
 
 # ERABILI DEN MATERIALA
 Orain, proiektuan erabili diren materialen lista ikusi daiteke:
-## ESP32 Beetle x(2) 
+## ESP32 Beetle
 ESP32 Soc txipen familia baten izena da, kostu txikikoa eta energia kontsumokoa, Wi-Fi eta Bluetooth teknologia dual integratuarekin.
 <p align="center">
   <img width="300" height="250" src="https://images-na.ssl-images-amazon.com/images/I/61%2BqvvB9jmL._AC_SX522_.jpg">
@@ -19,12 +19,12 @@ ESP8266 Wi-Fi kostu txikiko txipa da, stack TCP/IP osoa eta mikrokontrolagailua 
   <img width="460" height="300" src="https://electronilab.co/wp-content/uploads/2016/02/NodeMCU-%E2%80%93-Board-de-desarrollo-con-m%C3%B3dulo-ESP8266-WiFi-y-Lua-1.jpg">
 </p>
 
-## Litio bateria(2)
+## Litio bateria
 Litio ioien bateria, Li-Ion bateria ere deitua, energia elektrikoa biltegiratzeko diseinatutako bi edo hiru energia gelaxkako gailu bat da.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSknJpL85TrrIiIRkXitM55FZY-IamVMxsvAA&usqp=CAU)
 
-## Magnetic Reed x(2)
+## Magnetic Reed
 Mihi-etengailu edo reed switch edo errele reed bat eremu magnetiko batek aktibatutako etengailu elektriko bat da.
  
 ![](https://robu.in/wp-content/uploads/2017/09/y213-magnetic-reed-switch-2-14mm-open-nadieleczone-1701-04-nadieleczone@2.jpg)
@@ -34,7 +34,7 @@ Metriful sentsorea CO2 sentsore bezala lan egingo du. Berez ez dauka CO2 sentsor
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwblSzBO-Mvk6_2urAxk1zS9GUyYxrpQ1_Eg&usqp=CAU)
 
-## Iman txikiak x(2).
+## Iman txikiak
 Neodimio-imana lur arraroen iman mota erabiliena da.
 <p align="center">
   <img width="460" height="300" src="https://cdn-tienda.bricogeek.com/615-thickbox_default/iman-de-neodimio-cubo.jpg">
