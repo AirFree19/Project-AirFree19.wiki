@@ -152,10 +152,6 @@ M.O. | Hardware & Software | 90 | 8€ | 720€
 
 * Led bat eta bozeragailu bat ezarri nahi genizkion baina azkenean Alexak alertak egitea erabaki zen.
 
-# ERREFERENTZIAK
-
-* Luis Llamas
-(https://www.luisllamas.es/esp8266-nodemcu/)
 
  
 
