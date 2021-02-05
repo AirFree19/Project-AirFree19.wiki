@@ -85,19 +85,24 @@ Leihoetan bukatzean, CO2 sentsorearekin eta ESP8266-arekin hasi izan genezakeen.
 Plakak egiteko, argazkietan ikusten diren bezala, lehendabizi Proteusean disenatu ziren, ondoren CircuitCam-en bidez LPKFn imprimatu ziren. Plakak operatibo utzi ondoren Arduino-arekin eta NodeRed-ekin martxan jartzeko prest geuden. Bitartean Kampoko karkasak disenatzen hasi ginen.
 ### Beetle
 
-(( Foto Karkasa Beetle))
-((Foto disenua Beetle))
+<p align="center">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/Leihoak%20sensor.jpg">
+</p>
+<p align="center">5. Leihoetako Karkaxa.
+
 
 ### CO2 Sentsorea
 
-(( Foto disenua CO2))
-(( Foto Karkasa CO2))
-
+<p align="center">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/Leihoak%20sensor.jpg">
+</p>
+<p align="center">6. NodeMCU eta Metriful.
 Hauek aparte imanei beste karkasa batzuk sortu dizkiogu, batez ere estetika hobetzeko.
 
-(( Foto diseno iman))
-((Foto karkasa iman))
-
+<p align="center">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/Leihoak%20sensor.jpg">
+</p>
+<p align="center">7. Imanentzako Karkaxa.
 # FUNTZIONAMENDUA
 Funtzinamendua hiru ataletan banatu daitezke:
 
