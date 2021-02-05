@@ -6,7 +6,7 @@
 Covid-19aren aurrean bizitzen ari garen situazioa errexteko, 20 minuturo 5 minutu leihoak irekitzeko IoT sistema bat eratuko dugu. Honen helburua CO2 sentsore batekin airean dagoen hainbat datu jasoko dira eta datu hauei esker, jakingo dugu noiz ireki edo itsi ditzazkegun leihoak. Bestalde, datu guztiak Raspberry-Pi batera bidali eta honek Alexa gailuarekin (NodeRed erabilita) leihoetan eta CO2 sentsorea bertatik konfiguratzeko aukera izango dugu. Jarraian, proiektuaren krokix bat gehituko da.
 
 # ERABILI DEN MATERIALA
-Orain, proiektuan erabili diren materialen lista ikusi daiteke:
+
 ## ESP32 Beetle
 ESP32 Soc txipen familia baten izena da, kostu txikikoa eta energia kontsumokoa, Wi-Fi eta Bluetooth teknologia dual integratuarekin.
 <p align="">
@@ -54,7 +54,7 @@ Alexa Amazonek sortutako ahots bidezko laguntzaile birtuala da.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpdzqa4x0bZ604yki8ZzIau0i9Gh8POd7MLw&usqp=CAU)
 
 # PROIEKTUAREN MONTAKETA
-Proiektuaren montaketarekin hasteko, lehendabizi hainbat probak egin ziren bai Beetle-arekin eta bai Magnetic Reed-arekin. Proba hauek ondo atera ziren momentuan lehenengo PCB-ak sortzen hasi ziren. PCB hau Beetle batentzako lekua izango zuen, erresistentzia batentzako baita ere eta azkenik Magnetic Reed-arentzako. Hiruak batera Leihoetako sentsore bat sortzen dute. Hortaz aparte, switch bat ezarri zen, dispositiboa nahi dugun baikotzean itzaltzeko aukera izateko. (Bi sentsoreak bateria bat eramango dute karkaxa generalean)
+Proiektuaren montaketarekin hasteko, lehendabizi hainbat probak egin ziren bai Beetle-arekin eta bai Magnetic Reed-arekin. Proba hauek ondo atera ziren momentuan lehenengo PCB-ak sortzen hasi ziren. Lehenengo PCB hau Beetle- bat, erresistentzia bat eta azkenik Magnetic Reed-a egongo liratezke. Hiruak batera Leihoetako sentsore bat sortzen dute. Hortaz aparte, switch bat ezarri zen, dispositiboa nahi dugun baikotzean itzaltzeko aukera izateko. (Bi sentsoreak bateria bat eramango dute karkaxa generalean)
 
 
 <p align="center">
@@ -82,7 +82,7 @@ Leihoetan bukatzean, CO2 sentsorearekin eta ESP8266-arekin hasi izan genezakeen.
 </p>
 <p align="center">4. CO2 sentsorearen plaka.
 
-Plakak egiteko, argazkietan ikusten diren bezala, lehendabizi Proteusean disenatu ziren, ondoren CircuitCam-en bidez LPKFn imprimatu ziren. Plakak operatibo utzi ondoren Arduino-arekin eta NodeRed-ekin martxan jartzeko prest geuden. Bitartean Kampoko karkasak disenatzen hasi ginen.
+Plakak egiteko, argazkietan ikusten diren bezala, lehendabizi Proteusean disenatu ziren, ondoren CircuitCam-en bidez LPKFn imprimatu . Plakak operatibo utzi ondoren Arduino-arekin eta NodeRed-ekin martxan jartzeko prest geuden. Bitartean Kampoko karkasak disenatzen hasi ginen.
 ### Beetle
 
 <p align="center">
