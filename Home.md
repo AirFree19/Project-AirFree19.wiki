@@ -86,7 +86,7 @@ Plakak egiteko, argazkietan ikusten diren bezala, lehendabizi Proteusean disenat
 ### Beetle
 
 <p align="center">
-  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/Leihoak%20sensor.jpg">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/IMG_20210205_103856.jpg">
 </p>
 <p align="center">5. Leihoetako Karkaxa.
 
@@ -94,15 +94,22 @@ Plakak egiteko, argazkietan ikusten diren bezala, lehendabizi Proteusean disenat
 ### CO2 Sentsorea
 
 <p align="center">
-  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/Leihoak%20sensor.jpg">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/IMG_20210205_103911.jpg">
 </p>
 <p align="center">6. NodeMCU eta Metriful.
+
 Hauek aparte imanei beste karkasa batzuk sortu dizkiogu, batez ere estetika hobetzeko.
 
 <p align="center">
-  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/Leihoak%20sensor.jpg">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/IMG_20210205_104511.jpg">
 </p>
 <p align="center">7. Imanentzako Karkaxa.
+
+<p align="center">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/IMG_20210205_104514.jpg">
+</p>
+<p align="center">8. Imanentzako Karkaxa.
+
 # FUNTZIONAMENDUA
 Funtzinamendua hiru ataletan banatu daitezke:
 
