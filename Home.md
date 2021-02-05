@@ -139,11 +139,11 @@ Erresistentziak | 48K | 2 | 0,12€ | 0,24€
 PCB xafla | Aurpegi bat | 3 | 5,9€ | 17,7€
 Magnetic Reed | --- | 2 | 0,62€ | 1,24€
 Raspberry | 5,1V | 1 | 36,44€ | 36,44€
-Karkaxa | --- | 3 | 5,00€ | 15,00€
+Karkaxa | --- | 5 | 5,00€ | 25,00€
 Imanak | --- | 4 | 0,32€ | 1,28€
 Elementua | Lana | Orduak | Prezioa orduko | Guztira
 M.O. | Hardware & Software | 90 | 8€ | 720€
- | | | | Totala: | 954,19€
+ | | | | Totala: | 964,19€
 
 # ONDORIOAK
 * Hasiera batean ESPNow sistema erabiltzen hasi ginen, baina ez genuen lortu ondo jutea(Arduino karpetan egongo da norbaitek probatu nahi badu)
