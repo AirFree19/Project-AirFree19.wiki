@@ -109,7 +109,7 @@ ESP8266 NodeMCU | 3,3V-3,6V | 1 | 2,55€ | 2,55€
 Metriful | 1,8-5V | 1 | 34,93€ | 34,93€
 Bateria | 6,4V  1,5Ah | 2 | 9,28€ | 18,56€
 Alexa | --- | 1 | 77,69€ | 77,69€
-Erresistentziak | 48Kohm | 2 | 0,12€ | 0,24€
+Erresistentziak | 48K | 2 | 0,12€ | 0,24€
 PCB xafla | Aurpegi bat | 3 | 5,9€ | 17,7€
 Magnetic Reed | --- | 2 | 0,62€ | 1,24€
 Raspberry | 5,1V | 1 | 36,44€ | 36,44€
