@@ -58,13 +58,13 @@ Proiektuaren montaketarekin hasteko, lehendabizi hainbat probak egin ziren bai B
 
 
 <p align="center">
-  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Leihoak%20sensor.PNG">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/Leihoak%20sensor.jpg">
 </p>
 <p align="center">1. Leihoko sentsoreen eskema proteusean.
 
 
 <p align="center">
-  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/IMG_20210204_082434.jpg">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/IMG_20210204_082434.jpg">
 </p>
 <p align="center">2. Leihoko sentsoreen plaka.
 
@@ -72,13 +72,13 @@ Leihoetan bukatzean, CO2 sentsorearekin eta ESP8266-arekin hasi izan genezakeen.
 
 
 <p align="center">
-  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/CO2%20Sensor.PNG">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/CO2%20Sensor.PNG">
 </p>
 <p align="center">3. CO2-sentsoreen eskema proteusean.
 
 
 <p align="center">
-  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/IMG_20210204_082351.jpg">
+  <img width="280" height="280" src="https://github.com/AirFree19/Project-AirFree19/blob/main/Argazkiak/IMG_20210204_082351.jpg">
 </p>
 <p align="center">4. CO2 sentsorearen plaka.
 
