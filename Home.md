@@ -154,7 +154,10 @@ M.O. | Hardware & Software | 90 | 8€ | 720€
 
 # ERREFERENTZIAK
 
+* Luis Llamas
+(https://www.luisllamas.es/esp8266-nodemcu/)
 
+ 
 
 
 
