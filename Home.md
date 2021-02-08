@@ -111,7 +111,7 @@ Hauek aparte imanei beste karkasa batzuk sortu dizkiogu, batez ere estetika hobe
 <p align="center">8. Imanentzako Karkaxa.
 
 # FUNTZIONAMENDUA
-Funtzinamendua hiru ataletan banatu daitezke:
+Funtzinamendua hiru ataletan banatu daiteke:
 
 Lehendabizi Beetle-ak aurkituko ditugu. Hauek leihoetan ezarriko dira eta leihoa ze egoeran dagoen esango digute. Hori egiteko NodeRed bitartez Rapberry-arekin konektatuta egongo da, hau da, Wifi bidez. Hau esan nahi du oso kontsumo handia eukiko duela eta arazo hori konpontzeko BeetleSleep programa ezarri diogu. BeetleSleep-eri esker lor dezakegu gure Beetle-ak soilik piztuta egotea seinale bat bidale behar duenean horrela gure kontsumoa murrizten eta bateriaren bizitza luzatuz.
 
